@@ -1,0 +1,1 @@
+Data Action Model (DAM) constitutes a way of managing data built on the basis of two concepts contained in the name: data and action. There is nothing else the model is going to perform other than store data and perform actions on it.
